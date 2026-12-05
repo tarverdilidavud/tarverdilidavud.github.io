@@ -58,6 +58,7 @@ h1, h2 { font-family: "Segoe UI", Arial, sans-serif; }
 .hero h1 { margin-bottom: 14px; font-size: clamp(3.2rem, 7vw, 5.7rem); font-weight: 800; letter-spacing: -.075em; line-height: 1.08; }
 .hero-subtitle { margin-bottom: 20px; color: #d3deeb; font-size: clamp(1.05rem, 2vw, 1.25rem); }
 .hero-description { max-width: 470px; margin-bottom: 32px; color: var(--muted); font-size: 1rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 16px; padding: 0 20px; border: 1px solid transparent; border-radius: 7px; font-size: .92rem; font-weight: 700; cursor: pointer; transition: transform .2s ease, background .2s ease, border-color .2s ease; }
 .button:hover { transform: translateY(-2px); }
 .button-primary { background: var(--accent); color: #071a20; }
