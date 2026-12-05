@@ -27,6 +27,7 @@
 .overlay-card, .checkpoint-card { width: min(440px, 100%); padding: clamp(18px, 4vw, 30px); border: 1px solid rgba(150, 196, 195, .25); border-radius: 13px; background: rgba(10, 25, 39, .96); box-shadow: 0 18px 55px rgba(0, 0, 0, .36); text-align: center; }
 .overlay-kicker { margin: 0 0 9px; color: var(--accent); font-size: .68rem; font-weight: 700; letter-spacing: .16em; }
 .overlay-card h2, .checkpoint-card h2 { margin: 0 0 11px; font-size: clamp(1.35rem, 3vw, 1.9rem); letter-spacing: -.045em; line-height: 1.2; }
+#complete-panel h2:focus { outline: none; }
 .overlay-card > p:not(.overlay-kicker), .checkpoint-card > p:not(.overlay-kicker) { margin: 0 0 20px; color: #c1ccda; font-size: .94rem; }
 .checkpoint-card { width: min(510px, 100%); text-align: left; }
 .checkpoint-card .overlay-kicker { text-align: left; }
