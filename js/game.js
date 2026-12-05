@@ -252,6 +252,7 @@ function resizeCanvas() {
   const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
   canvas.width = Math.max(1, Math.round(bounds.width * pixelRatio));
   canvas.height = Math.max(1, Math.round(bounds.height * pixelRatio));
+  // Keep the game world fixed while scaling its drawing to the canvas size.
   scaleX = canvas.width / worldWidth;
   scaleY = canvas.height / worldHeight;
   draw(performance.now());
@@ -327,6 +328,7 @@ function updatePlayer(deltaSeconds) {
   const vertical = Number(pressedDirections.has("down")) - Number(pressedDirections.has("up"));
   if (horizontal === 0 && vertical === 0) return;
 
+  // Normalize input so diagonal movement is not faster.
   const magnitude = Math.hypot(horizontal, vertical);
   const directionX = horizontal / magnitude;
   const directionY = vertical / magnitude;
